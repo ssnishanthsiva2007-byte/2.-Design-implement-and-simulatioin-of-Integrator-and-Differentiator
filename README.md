@@ -81,7 +81,7 @@ We get, CF = (1.59*103*10-7) / 15.9*103
   **TABULATION:**
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/af170399-47f4-421f-9bfa-f168df2a37e8" />
 **OUTPUT GRAPH**
-<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8ff2cb86-377b-4223-84da-03278afc94b4" />
+![Uploading image.png…]()
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
 •	New schematic window open.
