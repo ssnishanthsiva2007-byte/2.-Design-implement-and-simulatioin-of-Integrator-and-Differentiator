@@ -59,23 +59,22 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 2. + Vcc and - Vcc supply is given to the power supply terminal of the Op-Amp IC.
 3.	By adjusting the amplitude and frequency knobs of the function generator, appropriate input voltage is applied to the inverting input terminal of the Op- Amp.
 4.	The output voltage is obtained in the CRO and the input and output voltage waveforms are plotted in a graph sheet.
-
- 
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
 
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/ebfc351a-47d4-4d74-8e48-63b23cad8053" />
 
   **MODEL GRAPH:**
+<img width="1600" height="789" alt="image" src="https://github.com/user-attachments/assets/90dd9cfb-b1c9-4e48-8c11-71f29a7b5b35" />
+<img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/529d9578-e7c6-4a62-bade-a010526ae259" />
 
 
   **TABULATION:**
- 
-
+ <img width="1600" height="812" alt="image" src="https://github.com/user-attachments/assets/84948480-3ac8-477b-a132-13bcba76d90f" />
 **MODEL CALCULATION:**
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
-
 
   **MODEL GRAPH:**
 
