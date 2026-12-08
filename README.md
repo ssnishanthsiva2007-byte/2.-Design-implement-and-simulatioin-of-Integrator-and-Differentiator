@@ -86,10 +86,25 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 •	Save the file by giving file name.
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
- 
   **LT SPICE**
   **CIRCUIT and Waveform**
   
+  **INTEGRATOR**
+  
+  **SINE WAVE**
+
+  <img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/99a0aa7d-f4f7-4cb1-8848-529e8d25ebb8" />
+
+**SQUARE WAVE**
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/eefb7f21-b44d-4981-bda9-6e7895d1e2dc" />
+
+**DIFFERENTIATOR WAVEFORM**
+**SINE WAVE**
+
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/fe6f472b-a359-498c-a1ae-659088d773c0" />
+
+**SQUARE WAVE**
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/f54de86d-30cd-4b64-8f82-240b8778d14d" />
 
 **RESULT:**
 Thus the Integrator and Differentiator are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
