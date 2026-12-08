@@ -71,6 +71,8 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
   **TABULATION:**
  <img width="1600" height="812" alt="image" src="https://github.com/user-attachments/assets/84948480-3ac8-477b-a132-13bcba76d90f" />
+ **OUTPUT GRAPH**
+ <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/c1e229de-e960-434a-95e5-fbde32e8cda6" />
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/15bbcd32-c756-4be9-9186-494adbb9889a" />
@@ -78,6 +80,8 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/34cd8889-2a77-47ac-813c-49ba7fdd690f" />
   **TABULATION:**
 <img width="1600" height="1200" alt="image" src="https://github.com/user-attachments/assets/af170399-47f4-421f-9bfa-f168df2a37e8" />
+**OUTPUT GRAPH**
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/8ff2cb86-377b-4223-84da-03278afc94b4" />
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
 •	New schematic window open.
